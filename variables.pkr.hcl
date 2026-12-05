@@ -23,7 +23,7 @@ variable "boot_command" {
 
 variable "authorized_key" {
   type    = string
-  default = "sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIC6G78vGIgPs/FXEXRBgsq0EyzABVZ5fU1Rxr8MjzhiyAAAABHNzaDo= user@sz.internal.three-sigma.org"
+  default = "ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAFVat0KU/C7XHpIpubY+wjXlpVfxYqNyqLxMuEfEBBh5M2gnnoMtAmdSXSyK4KVCsk8zoEYfaEShWW42uN9D/l1ggAiS5VuhSiS7ZVl2SLbzVl4G7MvASWk9OJsIezEwRKN5cT3cl9CvlL+rNZ+r78rlow6EJdP7KAMOG/ruGOdkSWr8w== user@sz"
 }
 
 variable "encrypted_root_password" {
